@@ -35,3 +35,10 @@ class BankAccount:
     def get_balance(self) -> float:
         """Return the current balance."""
         return self.balance
+
+ba = BankAccount("Kantawat", 20000000)
+print(ba.get_balance())
+print(ba.deposit(500000))
+print(ba.withdraw(30000000))
+print(ba.withdraw(1000000))
+print(ba.get_balance())
